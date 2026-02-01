@@ -1,0 +1,1 @@
+console.log('Frontend placeholder – full code in README');
